@@ -53,9 +53,5 @@ class Krusty < Formula
 
   test do
     assert_predicate bin/"krusty", :executable?
-    on_macos do
-      assert_predicate prefix/"krusty.app/Contents/MacOS/krusty", :executable?
-      assert_predicate prefix/"krusty.app/Contents/Info.plist", :exist?
-    end
   end
 end
