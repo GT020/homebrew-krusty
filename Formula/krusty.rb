@@ -2,7 +2,7 @@ class Krusty < Formula
   desc "Native Kubernetes desktop client built with GPUI"
   homepage "https://github.com/GT020/krusty"
   url "https://github.com/GT020/krusty/archive/refs/tags/v0.0.6.tar.gz"
-  sha256 "68539aeaf6ae8b4665203e18b4f6a5bb5c771854c1391d94ea2f565d6ab2f38b"
+  sha256 "e513656e40badccb93b26ca1917c89d3bba3414921dd206e74cdf087eef2d246"
   license "GPL-2.0-only"
 
   head "https://github.com/GT020/krusty.git", branch: "main"
